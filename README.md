@@ -21,6 +21,7 @@ Problems that I have solved on leetcode for practice...
 | [0001-two-sum](https://github.com/Ruthi007/Leetcode_problems/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Ruthi007/Leetcode_problems/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Ruthi007/Leetcode_problems/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Ruthi007/Leetcode_problems/tree/master/0016-3sum-closest) |
 | [0035-search-insert-position](https://github.com/Ruthi007/Leetcode_problems/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/Ruthi007/Leetcode_problems/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/Ruthi007/Leetcode_problems/tree/master/0042-trapping-rain-water) |
@@ -117,6 +118,7 @@ Problems that I have solved on leetcode for practice...
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Ruthi007/Leetcode_problems/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Ruthi007/Leetcode_problems/tree/master/0016-3sum-closest) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Ruthi007/Leetcode_problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/Ruthi007/Leetcode_problems/tree/master/0042-trapping-rain-water) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ruthi007/Leetcode_problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -151,6 +153,7 @@ Problems that I have solved on leetcode for practice...
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Ruthi007/Leetcode_problems/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Ruthi007/Leetcode_problems/tree/master/0016-3sum-closest) |
 | [0347-top-k-frequent-elements](https://github.com/Ruthi007/Leetcode_problems/tree/master/0347-top-k-frequent-elements) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Ruthi007/Leetcode_problems/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0912-sort-an-array](https://github.com/Ruthi007/Leetcode_problems/tree/master/0912-sort-an-array) |
