@@ -45,6 +45,7 @@ Problems that I have solved on leetcode for practice...
 | [0643-maximum-average-subarray-i](https://github.com/Ruthi007/Leetcode_problems/tree/master/0643-maximum-average-subarray-i) |
 | [0739-daily-temperatures](https://github.com/Ruthi007/Leetcode_problems/tree/master/0739-daily-temperatures) |
 | [0845-longest-mountain-in-array](https://github.com/Ruthi007/Leetcode_problems/tree/master/0845-longest-mountain-in-array) |
+| [0860-lemonade-change](https://github.com/Ruthi007/Leetcode_problems/tree/master/0860-lemonade-change) |
 | [0912-sort-an-array](https://github.com/Ruthi007/Leetcode_problems/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/Ruthi007/Leetcode_problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1528-kids-with-the-greatest-number-of-candies](https://github.com/Ruthi007/Leetcode_problems/tree/master/1528-kids-with-the-greatest-number-of-candies) |
@@ -82,6 +83,7 @@ Problems that I have solved on leetcode for practice...
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Ruthi007/Leetcode_problems/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/Ruthi007/Leetcode_problems/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/Ruthi007/Leetcode_problems/tree/master/0605-can-place-flowers) |
+| [0860-lemonade-change](https://github.com/Ruthi007/Leetcode_problems/tree/master/0860-lemonade-change) |
 ## String
 |  |
 | ------- |
