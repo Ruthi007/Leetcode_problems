@@ -97,6 +97,7 @@ Problems that I have solved on leetcode for practice...
 | [0392-is-subsequence](https://github.com/Ruthi007/Leetcode_problems/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/Ruthi007/Leetcode_problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/Ruthi007/Leetcode_problems/tree/master/0443-string-compression) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ruthi007/Leetcode_problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
 | ------- |
@@ -135,6 +136,7 @@ Problems that I have solved on leetcode for practice...
 | [0845-longest-mountain-in-array](https://github.com/Ruthi007/Leetcode_problems/tree/master/0845-longest-mountain-in-array) |
 | [0881-boats-to-save-people](https://github.com/Ruthi007/Leetcode_problems/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Ruthi007/Leetcode_problems/tree/master/0977-squares-of-a-sorted-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ruthi007/Leetcode_problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Prefix Sum
 |  |
 | ------- |
